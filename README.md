@@ -6,8 +6,7 @@ This project focuses on detecting fraudulent financial transactions using machin
 The objective of this project is to detect fraudulent transactions by analyzing transaction data and identifying unusual patterns using machine learning techniques. The project demonstrates how predictive models can help prevent financial fraud.
 
 ## Dataset
-Dataset Link: posted as creditcard.csv (1)
-
+Dataset Link: (https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 The dataset contains transaction-related information used to identify patterns that indicate fraudulent or legitimate activities.
 
 ## Tools & Technologies
